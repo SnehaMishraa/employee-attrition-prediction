@@ -102,3 +102,8 @@ streamlit run app.py
 ## Note
 
 The model provides statistical predictions and decision-support information. A risk score should not be treated as proof that an individual employee will leave.
+
+##
+```bash
+website link -> https://employee-attritionn.streamlit.app/
+```
